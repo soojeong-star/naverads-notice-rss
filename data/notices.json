@@ -114,7 +114,7 @@
   "34974": {
     "id": "34974",
     "title": "(수정) 쇼핑검색광고 신규 지표 '클릭 기대지수' 도입 및 기존 품질지수 종료 안내",
-    "source_date": "2026-11-20",
+    "source_date": "2026-12-02",
     "url": "https://ads.naver.com/notice/34974",
     "discovered_at": "Fri, 13 Nov 2026 03:35:31 GMT"
   },
@@ -236,5 +236,19 @@
     "source_date": "2026-12-02",
     "url": "https://ads.naver.com/notice/35832",
     "discovered_at": "Wed, 02 Dec 2026 05:52:07 GMT"
+  },
+  "35679": {
+    "id": "35679",
+    "title": "[ADVoost 쇼핑/쇼핑검색광고] 네이버플러스 스토어 마이쇼핑 홈·주문/배송내역 쇼핑추천광고 신규 노출 안내",
+    "source_date": "2026-12-02",
+    "url": "https://ads.naver.com/notice/35679",
+    "discovered_at": "Wed, 02 Dec 2026 09:16:22 GMT"
+  },
+  "35807": {
+    "id": "35807",
+    "title": "[ADVoost 쇼핑] 네이버 AI탭 쇼핑 광고 노출 테스트 안내",
+    "source_date": "2026-12-02",
+    "url": "https://ads.naver.com/notice/35807",
+    "discovered_at": "Wed, 02 Dec 2026 09:16:22 GMT"
   }
 }
