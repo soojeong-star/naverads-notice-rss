@@ -250,5 +250,40 @@
     "source_date": "2026-12-02",
     "url": "https://ads.naver.com/notice/35807",
     "discovered_at": "Wed, 02 Dec 2026 09:16:22 GMT"
+  },
+  "35882": {
+    "id": "35882",
+    "title": "네이버페이 시스템 점검에 따른 네이버 광고 영향 안내 (12/5)",
+    "source_date": "2026-12-03",
+    "url": "https://ads.naver.com/notice/35882",
+    "discovered_at": "Thu, 03 Dec 2026 09:25:52 GMT"
+  },
+  "35662": {
+    "id": "35662",
+    "title": "플레이스검색광고 미용실·네일샵 업종 place+ 라벨 · connect+ 혜택 추가 안내",
+    "source_date": "2026-12-03",
+    "url": "https://ads.naver.com/notice/35662",
+    "discovered_at": "Thu, 03 Dec 2026 09:25:52 GMT"
+  },
+  "35680": {
+    "id": "35680",
+    "title": "플레이스검색광고 음식점 업종 신규 UI 적용 검색어 확대 안내",
+    "source_date": "2026-12-03",
+    "url": "https://ads.naver.com/notice/35680",
+    "discovered_at": "Thu, 03 Dec 2026 09:25:52 GMT"
+  },
+  "35738": {
+    "id": "35738",
+    "title": "플레이스검색광고 음식점 업종 목록형 업체 검색 결과 개편 정식 적용 안내",
+    "source_date": "2026-12-03",
+    "url": "https://ads.naver.com/notice/35738",
+    "discovered_at": "Thu, 03 Dec 2026 09:25:52 GMT"
+  },
+  "35824": {
+    "id": "35824",
+    "title": "[ADVoost 쇼핑/쇼핑검색광고] 네이버 PC 메인 쇼핑블록 '홀리데이+세일' 탭 운영 안내",
+    "source_date": "2026-12-03",
+    "url": "https://ads.naver.com/notice/35824",
+    "discovered_at": "Thu, 03 Dec 2026 09:25:52 GMT"
   }
 }
