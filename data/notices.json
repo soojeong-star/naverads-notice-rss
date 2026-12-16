@@ -348,5 +348,33 @@
     "source_date": "2026-12-14",
     "url": "https://ads.naver.com/notice/36115",
     "discovered_at": "Mon, 14 Dec 2026 11:01:55 GMT"
+  },
+  "36113": {
+    "id": "36113",
+    "title": "[디스플레이 광고] 스마트채널 이미지 배너(750×280) 소재 노출 종료 안내",
+    "source_date": "2026-12-16",
+    "url": "https://ads.naver.com/notice/36113",
+    "discovered_at": "Wed, 16 Dec 2026 10:19:58 GMT"
+  },
+  "36151": {
+    "id": "36151",
+    "title": "(복구완료 / 수정2)일부 파워링크 광고 노출 오류 안내",
+    "source_date": "2026-12-16",
+    "url": "https://ads.naver.com/notice/36151",
+    "discovered_at": "Wed, 16 Dec 2026 10:19:58 GMT"
+  },
+  "36138": {
+    "id": "36138",
+    "title": "[디스플레이 광고] 쇼핑 고객 확장 캠페인 네이티브 이미지 소재 운영 종료 예정 및 다이내믹 소재 전환 안내",
+    "source_date": "2026-12-16",
+    "url": "https://ads.naver.com/notice/36138",
+    "discovered_at": "Wed, 16 Dec 2026 10:19:58 GMT"
+  },
+  "36144": {
+    "id": "36144",
+    "title": "[안내] 네이버 메인 우리동네판 종료에 따른 지역소상공인광고 노출 지면 변경 안내",
+    "source_date": "2026-12-16",
+    "url": "https://ads.naver.com/notice/36144",
+    "discovered_at": "Wed, 16 Dec 2026 10:19:58 GMT"
   }
 }
